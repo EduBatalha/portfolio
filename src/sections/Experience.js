@@ -13,6 +13,12 @@ function Experience() {
       <h2>{t.experience.title}</h2>
 
       <div>
+        <h3>{t.experience.ebury.title}</h3>
+        <p className='cargo'>{t.experience.ebury.position}</p>
+        <p>{t.experience.ebury.description}</p>
+      </div>
+
+      <div>
         <h3>{t.experience.reclame.title}</h3>
         <p className='cargo'>{t.experience.reclame.position}</p>
         <p>

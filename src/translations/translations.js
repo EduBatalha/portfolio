@@ -17,15 +17,15 @@ export const translations = {
     // About
     about: {
       title: 'About Me',
-      paragraph1: 'At 22, I am a technology specialist driven by the intersection of data, automation, and user experience.',
+      paragraph1: 'I am a technology specialist working where technical support, software and data meet.',
       paragraph1Bold1: 'Systems Analysis',
       paragraph1Bold2: 'MBA in Big Data & Artificial Intelligence',
       paragraph1Rest: 'my career is defined by rapid technical growth.',
       paragraph2: 'Currently, I serve as an',
-      paragraph2Bold1: 'L2 Technical Support Analyst at Reclame AQUI',
-      paragraph2Rest: 'focusing on complex troubleshooting and critical bug fixes using',
-      paragraph2Bold2: 'MongoDB and Elasticsearch',
-      paragraph2End: 'to ensure platform reliability.',
+      paragraph2Bold1: 'Technical Specialist at Ebury',
+      paragraph2Rest: 'bridging customer support and engineering with',
+      paragraph2Bold2: 'SQL, JQL and Postman',
+      paragraph2End: 'to diagnose and solve complex platform problems.',
       paragraph3: 'My Fullstack background helps me understand the architecture behind every issue, while I leverage automation tools like',
       paragraph3Bold1: 'n8n',
       paragraph3Bold2: 'Cursor',
@@ -55,10 +55,15 @@ export const translations = {
     // Experience
     experience: {
       title: 'Professional Experience',
+      ebury: {
+        title: 'Ebury',
+        position: 'Technical Specialist (Mar 2026 – Present)',
+        description: 'Technical bridge between first-line customer support and engineering. I diagnose complex platform problems with SQL, JQL and Postman, and build Jira Analytics dashboards to track team performance and find root causes.'
+      },
       reclame: {
         title: 'Reclame AQUI',
-        position: 'L2 Technical Support Analyst (Jan 2025 – Present)',
-        description: 'I act as a specialized technical escalation point for complex external customer incidents. I am responsible for bug diagnosis and platform performance maintenance, using',
+        position: 'L2 Technical Support Analyst (Jan 2025 – Feb 2026)',
+        description: 'I acted as a specialized technical escalation point for complex external customer incidents. I was responsible for bug diagnosis and platform performance maintenance, using',
         descriptionBold1: 'MongoDB',
         descriptionBold2: 'Elasticsearch',
         descriptionEnd: 'for log analysis and large-scale data manipulation.'
@@ -80,6 +85,10 @@ export const translations = {
     // Projects
     projects: {
       title: 'Projects',
+      reports: {
+        title: 'Construction Reporting App',
+        description: 'Offline-first PWA on Firebase for site reports, purchasing and costs, with tested releases through GitHub Actions. Private code.'
+      },
       cep: {
         title: 'CEP Finder',
         description: 'Mobile application that queries <br />the ViaCEP API, built with MVVM pattern.'
@@ -95,10 +104,6 @@ export const translations = {
       portfolio: {
         title: 'This Portfolio :)',
         description: 'This portfolio is a React application in SPA architecture pattern, I used JavaScript, HTML and SCSS.'
-      },
-      coming: {
-        title: 'Coming soon..',
-        description: 'I will soon have new projects to showcase.'
       },
       link: 'Project Link'
     },
@@ -120,7 +125,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      text: '© 2025 Eduardo Victor Batalha de Oliveira. All rights reserved.'
+      text: '© 2026 Eduardo Victor Batalha de Oliveira. All rights reserved.'
     }
   },
   pt: {
@@ -141,15 +146,15 @@ export const translations = {
     // About
     about: {
       title: 'Sobre Mim',
-      paragraph1: 'Aos 22 anos, sou um entusiasta de tecnologia que acredita na união entre dados, automação e a experiência do usuário.',
+      paragraph1: 'Sou especialista em tecnologia e atuo onde suporte técnico, software e dados se encontram.',
       paragraph1Bold1: 'Análise e Desenvolvimento de Sistemas',
       paragraph1Bold2: 'MBA em Big Data e Inteligência Analítica',
       paragraph1Rest: 'minha trajetória é marcada por uma evolução técnica constante.',
       paragraph2: 'Atualmente, atuo como',
-      paragraph2Bold1: 'Analista de Suporte Técnico N2 no Reclame AQUI',
-      paragraph2Rest: 'onde realizo diagnósticos complexos e resolução de bugs críticos utilizando ferramentas como',
-      paragraph2Bold2: 'MongoDB e Elasticsearch',
-      paragraph2End: 'para garantir a estabilidade da plataforma.',
+      paragraph2Bold1: 'Especialista Técnico na Ebury',
+      paragraph2Rest: 'fazendo a ponte entre o suporte ao cliente e a engenharia, com',
+      paragraph2Bold2: 'SQL, JQL e Postman',
+      paragraph2End: 'para diagnosticar e resolver problemas complexos da plataforma.',
       paragraph3: 'Minha base como Desenvolvedor Fullstack permite-me compreender a arquitetura por trás dos problemas, enquanto utilizo ferramentas de automação como',
       paragraph3Bold1: 'n8n',
       paragraph3Bold2: 'Cursor',
@@ -179,10 +184,15 @@ export const translations = {
     // Experience
     experience: {
       title: 'Experiência Profissional',
+      ebury: {
+        title: 'Ebury',
+        position: 'Especialista Técnico (Mar 2026 – Presente)',
+        description: 'Ponte técnica entre o suporte ao cliente (N1) e a engenharia. Diagnostico problemas complexos da plataforma com SQL, JQL e Postman, e crio dashboards no Jira Analytics para acompanhar o time e achar causas-raiz.'
+      },
       reclame: {
         title: 'Reclame AQUI',
-        position: 'Analista de Suporte Técnico N2 (Jan 2025 – Presente)',
-        description: 'Atuo como ponto de escalonamento técnico especializado para incidentes complexos de clientes externos. Sou responsável pelo diagnóstico de bugs e manutenção da performance da plataforma, utilizando',
+        position: 'Analista de Suporte Técnico N2 (Jan 2025 – Fev 2026)',
+        description: 'Atuei como ponto de escalonamento técnico especializado para incidentes complexos de clientes externos. Fui responsável pelo diagnóstico de bugs e manutenção da performance da plataforma, utilizando',
         descriptionBold1: 'MongoDB',
         descriptionBold2: 'Elasticsearch',
         descriptionEnd: 'para análise de logs e manipulação de dados em larga escala.'
@@ -204,6 +214,10 @@ export const translations = {
     // Projects
     projects: {
       title: 'Projetos',
+      reports: {
+        title: 'App de Relatórios de Obra',
+        description: 'PWA offline-first em Firebase para relatórios de obra, compras e custos, com publicação testada via GitHub Actions. Código privado.'
+      },
       cep: {
         title: 'Buscador de CEP',
         description: 'Aplicação mobile que consulta <br />a API ViaCEP, construída com padrão MVVM.'
@@ -219,10 +233,6 @@ export const translations = {
       portfolio: {
         title: 'Este Portfólio :)',
         description: 'Esse portfólio é uma aplicação React no padrão de arquitetura SPA, utilizei JavaScript, HTML e SCSS.'
-      },
-      coming: {
-        title: 'Em andamento..',
-        description: 'Logo terei novos projetos para expor.'
       },
       link: 'Link para o Projeto'
     },
@@ -244,7 +254,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      text: '© 2025 Eduardo Victor Batalha de Oliveira. Todos os direitos reservados.'
+      text: '© 2026 Eduardo Victor Batalha de Oliveira. Todos os direitos reservados.'
     }
   }
 };

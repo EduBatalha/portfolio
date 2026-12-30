@@ -10,6 +10,10 @@ function Projects() {
 
   const projectsData = [
     {
+      title: t.projects.reports.title,
+      description: t.projects.reports.description,
+    },
+    {
       title: t.projects.cep.title,
       description: t.projects.cep.description,
       link: 'https://github.com/EduBatalha/AdressInfoVerificator',
@@ -28,10 +32,6 @@ function Projects() {
       title: t.projects.portfolio.title,
       description: t.projects.portfolio.description,
       link: 'https://github.com/EduBatalha/portfolio',
-    },
-    {
-      title: t.projects.coming.title,
-      description: t.projects.coming.description,
     },
   ];
 
