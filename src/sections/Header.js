@@ -15,6 +15,7 @@ function Header() {
           <div className="header">
             <p className='first-text'>{t.header.greeting}</p>
             <h1>EDUARDO <br></br>BATALHA</h1>
+            <p className='first-text'><strong>{t.header.role}</strong></p>
             <p className='first-text'>{t.header.tagline}</p>
           </div>
           <div className="grid">

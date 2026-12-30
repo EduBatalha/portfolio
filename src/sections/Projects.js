@@ -36,8 +36,7 @@ function Projects() {
   ];
 
   const settings = {
-    autoplay: true,
-    autoplaySpeed: 3000,
+    autoplay: false,
     dots: true,
     infinite: true,
     speed: 500,

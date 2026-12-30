@@ -12,6 +12,7 @@ export const translations = {
     // Header
     header: {
       greeting: 'Hello, my name is',
+      role: 'Technical Support Engineer · SQL, APIs, logs · English C2',
       tagline: 'and I like to simplify complicated things'
     },
     // About
@@ -19,9 +20,9 @@ export const translations = {
       title: 'About Me',
       paragraph1: 'I am a technology specialist working where technical support, software and data meet.',
       paragraph1Bold1: 'Systems Analysis',
-      paragraph1Bold2: 'MBA in Big Data & Artificial Intelligence',
+      paragraph1Bold2: 'MBA in Big Data & Analytical Intelligence',
       paragraph1Rest: 'my career is defined by rapid technical growth.',
-      paragraph2: 'Currently, I serve as an',
+      paragraph2: 'Currently, I serve as a',
       paragraph2Bold1: 'Technical Specialist at Ebury',
       paragraph2Rest: 'bridging customer support and engineering with',
       paragraph2Bold2: 'SQL, JQL and Postman',
@@ -141,6 +142,7 @@ export const translations = {
     // Header
     header: {
       greeting: 'Olá, me chamo',
+      role: 'Engenheiro de Suporte Técnico · SQL, APIs, logs · Inglês C2',
       tagline: 'e gosto de simplificar coisas complicadas'
     },
     // About
